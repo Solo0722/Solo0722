@@ -32,7 +32,6 @@ I am also a software engineer with 4+ years of experience.
 
 ## GitHub Statistics
 
-![Solomon's GitHub stats](https://github-readme-stats.vercel.app/api?username=Solo0722&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=false)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Solo0722&theme=blue_navy&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Solo0722&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 

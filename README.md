@@ -19,7 +19,7 @@ I am also a software engineer with 4+ years of experience.
 - **Based in:** Fargo, ND, USA
 - **Research/Expertise:** Machine Learning, Deep Learning, Computer Vision, Software Engineering, DevOps
 - **Email:** owusuansahsolomon39@gmail.com
-- **Resume:** [Download CV](https://drive.google.com/file/d/1qX3EMPsnfce_Tw-jFDH5qVIIIl6tP2XV/view?usp=sharing)
+- **CV:** [Download CV](https://drive.google.com/file/d/1qX3EMPsnfce_Tw-jFDH5qVIIIl6tP2XV/view?usp=sharing)
   
 
 ## Tech Stack

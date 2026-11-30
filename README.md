@@ -1,4 +1,4 @@
-![Solomon Owusu Ansah — Software Developer](https://media.licdn.com/dms/image/v2/D5616AQHXWAz-hvMA9Q/profile-displaybackgroundimage-shrink_350_1400/B56aIroo7jIwAY-/0/1796028403679?e=1797465600&v=beta&t=p146ZdkP6MOg3E3tStfXxau41MwbATRqqDwZUugcggI)
+<img width="1584" height="396" alt="image" src="https://github.com/user-attachments/assets/1d93b96f-8cae-4219-8c42-431265747ef7" />
 
 <div align="left">
 

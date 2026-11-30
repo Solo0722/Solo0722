@@ -1,4 +1,4 @@
-[![Solomon Owusu Ansah — Software Developer](https://media.licdn.com/dms/image/v2/D5616AQHXWAz-hvMA9Q/profile-displaybackgroundimage-shrink_350_1400/B56aIroo7jIwAY-/0/1796028403679?e=1797465600&v=beta&t=p146ZdkP6MOg3E3tStfXxau41MwbATRqqDwZUugcggI)
+![Solomon Owusu Ansah — Software Developer](https://media.licdn.com/dms/image/v2/D5616AQHXWAz-hvMA9Q/profile-displaybackgroundimage-shrink_350_1400/B56aIroo7jIwAY-/0/1796028403679?e=1797465600&v=beta&t=p146ZdkP6MOg3E3tStfXxau41MwbATRqqDwZUugcggI)
 
 <div align="left">
 

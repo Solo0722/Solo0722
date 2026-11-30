@@ -14,7 +14,7 @@
 
 I am a graduate research assistant and master's student at North Dakota State University, working in machine learning, deep learning, and computer vision.
 
-I am also a software developer with 4+ years of experience.
+I am also a software engineer with 4+ years of experience.
 
 - **Based in:** Fargo, ND, USA
 - **Research/Expertise:** Machine Learning, Deep Learning, Computer Vision, Software Engineering, DevOps
